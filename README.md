@@ -12,7 +12,7 @@ Look at the distance between design and code...that's where you'll find me
 - **Rapid Prototyping:** Making rectangles tangible, interactive, and testable in record time.
 
 
-## Find me elsewhere
+## Find me
 
 - **Portfolio:** [clementbassey.com](https://clementbassey.com)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/clement-bassey/)
