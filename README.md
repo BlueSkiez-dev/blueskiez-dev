@@ -1,10 +1,10 @@
-# I'm Clem.
+# Halo I'm Clem.
 ### Design Engineer, Builda✨
 
 Look at the distance between design and code...that's where you'll find me
 
 
-## Range
+## Wat I DO
 
 - **Product & UX Design:** Turning complex problems into clear, intuitive rectangles.
 - **Design Engineering:** Building pixel-perfect interfaces that stay true to the design, down to the tiniest itty-bitty rectangle.
@@ -12,7 +12,7 @@ Look at the distance between design and code...that's where you'll find me
 - **Rapid Prototyping:** Making rectangles tangible, interactive, and testable in record time.
 
 
-## Looking for meii?
+## Lookin forme??
 
 - **Portfolio:** [clementbassey.com](https://clementbassey.com)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/clement-bassey/)
@@ -20,4 +20,4 @@ Look at the distance between design and code...that's where you'll find me
 
 ---
 
-<sub>What this do? Oh...nvm.</sub>
+<sub>Wat this do? Oh...nvm.</sub>
