@@ -7,12 +7,12 @@ Look at the distance between design and code...that's where you'll find me
 ## Range
 
 - **Product & UX Design:** Turning complex problems into clear, intuitive rectangles.
-- **Design Engineering:** Building mind-blowing interfaces that stay true to the design, down to the rectangles.
-- **Design Systems:** Creating reusable rectangles, design foundations, and scalable UI architecture.
+- **Design Engineering:** Building pixel-perfect interfaces that stay true to the design, down to the tiniest itty-bitty rectangle.
+- **Design Systems:** Creating world-class reusable components, design foundations, and scalable UI architecture.
 - **Rapid Prototyping:** Making rectangles tangible, interactive, and testable in record time.
 
 
-## Find me
+## Looking for meii?
 
 - **Portfolio:** [clementbassey.com](https://clementbassey.com)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/clement-bassey/)
