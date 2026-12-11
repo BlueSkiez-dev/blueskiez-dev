@@ -1,7 +1,7 @@
 # Halo I'm Clem.
 ### Design Engineer, Builda✨
 
-Look at the distance between design and code...that's where you'll find me
+Look at the distance between design and code...that's where you'll find me.
 
 
 ## Wat I DO
